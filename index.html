@@ -1,0 +1,249 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Miel Amarga — Casa rural para 25 en La Alcarria</title>
+<meta name="description" content="Una casa entera para tu tribu. 8 habitaciones, sala de fiesta años 80, piscina con jacuzzi, paellero y vistas a la sierra. Albalate de Zorita, Guadalajara." />
+<script src="https://cdn.tailwindcss.com"></script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,700;1,500&family=Inter:wght@300;400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --bone: #f4ede0;
+    --bone-soft: #ece2cf;
+    --ink: #161310;
+    --ink-soft: #2a2520;
+    --terra: #c45a2f;
+    --terra-dark: #8e3c1b;
+    --honey: #d99b3d;
+    --muted: #6b6258;
+  }
+  html { scroll-behavior: smooth; overflow-x: hidden; }
+  body { font-family: 'Inter', sans-serif; color: var(--ink); background: var(--bone); overflow-x: hidden; }
+  .serif { font-family: 'Playfair Display', serif; letter-spacing: -0.02em; line-height: 1.05; }
+  .mono { font-family: 'JetBrains Mono', monospace; }
+  .container-x { max-width: 1240px; margin: 0 auto; padding-left: 1.25rem; padding-right: 1.25rem; }
+  @media (min-width: 768px) { .container-x { padding-left: 1.5rem; padding-right: 1.5rem; } }
+  .grain { background-image: radial-gradient(rgba(22,19,16,0.05) 1px, transparent 1px); background-size: 4px 4px; }
+  .hero-img { background: url('assets/gallery-05__dron01-1920w.jpeg') center/cover no-repeat; }
+  .ticker { animation: scroll-x 40s linear infinite; }
+  @keyframes scroll-x { from { transform: translateX(0); } to { transform: translateX(-50%); } }
+  .lift { transition: transform .5s cubic-bezier(.2,.7,.2,1); }
+  .lift:hover { transform: translateY(-6px); }
+  .underline-honey { background-image: linear-gradient(var(--honey), var(--honey)); background-size: 100% 6px; background-position: 0 88%; background-repeat: no-repeat; padding-bottom: 2px; }
+  .ring-bone { box-shadow: inset 0 0 0 1px rgba(22,19,16,0.1); }
+  .wa-fab { position: fixed; right: 1.25rem; bottom: 1.25rem; z-index: 40; background: #25D366; color: #04140a; border-radius: 9999px; padding: .95rem 1.2rem; font-weight: 700; font-size: .92rem; box-shadow: 0 16px 32px -10px rgba(37,211,102,.5); display: inline-flex; align-items: center; gap: .55rem; }
+  .wa-fab:hover { transform: translateY(-2px); }
+  .num { font-family: 'Playfair Display', serif; font-feature-settings: "lnum"; }
+</style>
+</head>
+<body class="grain">
+
+<header class="absolute inset-x-0 top-0 z-30">
+  <div class="container-x flex items-center justify-between py-6 text-white">
+    <div class="flex items-center gap-3">
+      <div class="serif italic text-2xl">Miel Amarga</div>
+      <div class="hidden md:block mono text-[10px] uppercase tracking-[0.25em] opacity-70 border border-white/30 rounded-full px-3 py-1">Est. en La Alcarria</div>
+    </div>
+    <nav class="hidden md:flex items-center gap-7 text-sm font-medium">
+      <a href="#casa" class="opacity-80 hover:opacity-100">La casa</a>
+      <a href="#tribu" class="opacity-80 hover:opacity-100">Para tu tribu</a>
+      <a href="#galeria" class="opacity-80 hover:opacity-100">Galería</a>
+      <a href="#precios" class="opacity-80 hover:opacity-100">Precios</a>
+    </nav>
+    <a href="https://wa.me/34638457769" target="_blank" rel="noopener" class="hidden md:inline-flex bg-[var(--terra)] hover:bg-[var(--terra-dark)] text-white text-sm font-semibold rounded-full px-5 py-2.5">Reservar fechas</a>
+  </div>
+</header>
+
+<section class="relative hero-img min-h-[92vh] md:min-h-screen flex items-end text-white">
+  <div class="absolute inset-0 bg-gradient-to-b from-black/40 via-black/55 to-black"></div>
+  <div class="relative container-x w-full pb-14 md:pb-24">
+    <div class="mono text-[11px] uppercase tracking-[0.4em] opacity-80 mb-5">Albalate de Zorita · Guadalajara</div>
+    <h1 class="serif text-[2.6rem] sm:text-6xl md:text-7xl xl:text-8xl max-w-5xl">
+      Una casa entera.<br/>
+      <span class="italic">Tu tribu.</span> 25 plazas.<br/>
+      Cero vecinos.
+    </h1>
+    <div class="mt-8 md:mt-10 grid grid-cols-2 md:grid-cols-4 gap-5 md:gap-8 max-w-3xl">
+      <div><div class="num text-4xl md:text-6xl text-[var(--honey)] leading-none">25</div><div class="mono text-[10px] md:text-[11px] uppercase tracking-widest opacity-70 mt-2">Personas</div></div>
+      <div><div class="num text-4xl md:text-6xl text-[var(--honey)] leading-none">8</div><div class="mono text-[10px] md:text-[11px] uppercase tracking-widest opacity-70 mt-2">Habitaciones</div></div>
+      <div><div class="num text-4xl md:text-6xl text-[var(--honey)] leading-none">9</div><div class="mono text-[10px] md:text-[11px] uppercase tracking-widest opacity-70 mt-2">Baños</div></div>
+      <div><div class="num text-4xl md:text-6xl text-[var(--honey)] leading-none">4,8</div><div class="mono text-[10px] md:text-[11px] uppercase tracking-widest opacity-70 mt-2">★ · 60 reseñas</div></div>
+    </div>
+    <div class="mt-12 flex flex-wrap items-center gap-5">
+      <a href="https://wa.me/34638457769" target="_blank" rel="noopener" class="bg-[var(--terra)] hover:bg-[var(--terra-dark)] rounded-full px-7 py-3.5 text-sm font-semibold">Consultar disponibilidad</a>
+      <a href="#galeria" class="text-sm font-medium opacity-80 hover:opacity-100">Ver fotos ↓</a>
+    </div>
+  </div>
+</section>
+
+<div class="bg-[var(--ink)] text-[var(--bone)] py-3 overflow-hidden">
+  <div class="ticker flex gap-10 whitespace-nowrap text-sm mono uppercase tracking-[0.25em]">
+    <span>· Sala de fiesta años 80</span><span>· Piscina con jacuzzi</span><span>· Paellero de gas</span><span>· Tele 65" 4K</span><span>· Salón de 95 m²</span><span>· WiFi de fibra</span><span>· Sin recargo por persona</span><span>· Mascotas, hablamos</span>
+    <span>· Sala de fiesta años 80</span><span>· Piscina con jacuzzi</span><span>· Paellero de gas</span><span>· Tele 65" 4K</span><span>· Salón de 95 m²</span><span>· WiFi de fibra</span><span>· Sin recargo por persona</span><span>· Mascotas, hablamos</span>
+  </div>
+</div>
+
+<section id="casa" class="py-16 md:py-32">
+  <div class="container-x grid md:grid-cols-12 gap-8 md:gap-12 items-end">
+    <div class="md:col-span-5 md:col-start-2">
+      <div class="mono text-[11px] uppercase tracking-[0.3em] text-[var(--terra)] mb-3">01 · La casa</div>
+      <h2 class="serif text-4xl sm:text-5xl md:text-6xl">Para los planes <span class="italic">que no caben</span> en un piso.</h2>
+    </div>
+    <div class="md:col-span-5">
+      <p class="text-lg leading-relaxed text-[var(--muted)]">Miel Amarga es <span class="underline-honey text-[var(--ink)] font-medium">una sola casa</span> que se alquila entera, a un único grupo. Nada de mezclarte con desconocidos. Nada de habitaciones sueltas. Os tomáis la casa entera, hacéis ruido del bueno, y a la mañana siguiente os despertáis con vistas a la sierra.</p>
+      <p class="mt-5 text-lg leading-relaxed text-[var(--muted)]">A las afueras de Albalate de Zorita, en el corazón de La Alcarria. Madrid a una hora. Cuenca al lado. La paz, gratis.</p>
+    </div>
+  </div>
+</section>
+
+<section id="tribu" class="py-16 md:py-28 bg-[var(--ink)] text-[var(--bone)]">
+  <div class="container-x">
+    <div class="mono text-[11px] uppercase tracking-[0.3em] text-[var(--honey)] mb-3">02 · Para tu tribu</div>
+    <h2 class="serif text-4xl sm:text-5xl md:text-6xl max-w-3xl">¿De cuál de los tuyos eres?</h2>
+
+    <div class="mt-10 md:mt-14 grid sm:grid-cols-2 lg:grid-cols-3 gap-3 md:gap-5">
+      <article class="lift bg-[var(--ink-soft)] rounded-sm p-8 border border-white/5">
+        <div class="num text-7xl text-[var(--honey)] leading-none">I.</div>
+        <h3 class="serif text-2xl mt-6">La cuadrilla de toda la vida</h3>
+        <p class="text-sm text-white/65 mt-3 leading-relaxed">Veinte de los de siempre, fin de semana sin críos, partida de mus en la sala de juegos, paella en el porche. La televisión 65" para el partido del sábado.</p>
+      </article>
+      <article class="lift bg-[var(--ink-soft)] rounded-sm p-8 border border-white/5">
+        <div class="num text-7xl text-[var(--honey)] leading-none">II.</div>
+        <h3 class="serif text-2xl mt-6">La familia entera</h3>
+        <p class="text-sm text-white/65 mt-3 leading-relaxed">Tres generaciones bajo el mismo techo, una mesa de cinco metros que cabe todo el mundo, piscina para los peques, jacuzzi para los abuelos.</p>
+      </article>
+      <article class="lift bg-[var(--ink-soft)] rounded-sm p-8 border border-white/5">
+        <div class="num text-7xl text-[var(--honey)] leading-none">III.</div>
+        <h3 class="serif text-2xl mt-6">El retiro de equipo</h3>
+        <p class="text-sm text-white/65 mt-3 leading-relaxed">Off-site sin distracciones. Fibra de verdad. Salón para reuniones, jardín para las pausas, sala de fiesta para el viernes. Madrid a una hora.</p>
+      </article>
+    </div>
+
+    <p class="mono text-xs uppercase tracking-[0.3em] text-white/40 mt-12">* No alquilamos para despedidas de soltero/a ni fiestas que molesten a los vecinos. Respeto al pueblo, siempre.</p>
+  </div>
+</section>
+
+<section id="galeria" class="py-16 md:py-28">
+  <div class="container-x">
+    <div class="flex items-end justify-between mb-8 md:mb-10 flex-wrap gap-4">
+      <div>
+        <div class="mono text-[11px] uppercase tracking-[0.3em] text-[var(--terra)] mb-3">03 · Galería</div>
+        <h2 class="serif text-4xl sm:text-5xl md:text-6xl">A vista de pájaro<span class="italic">,</span> y de cerca.</h2>
+      </div>
+      <a href="https://www.google.com/maps/place/Casa+Rural+Miel+Amarga" target="_blank" rel="noopener" class="mono text-xs uppercase tracking-[0.25em] text-[var(--muted)] hover:text-[var(--ink)]">Ver en Google ↗</a>
+    </div>
+
+    <div class="grid grid-cols-6 grid-rows-3 gap-2 md:gap-3 h-[70vh] min-h-[420px] md:h-[78vh]">
+      <div class="col-span-3 row-span-2 ring-bone overflow-hidden"><img src="assets/gallery-10__dron02-b3f5aa37-1920w.jpeg" alt="Vista aérea" class="w-full h-full object-cover hover:scale-105 transition duration-700"/></div>
+      <div class="col-span-3 row-span-1 ring-bone overflow-hidden"><img src="assets/gallery-03__pantano-1920w.jpg" alt="Pantano" class="w-full h-full object-cover hover:scale-105 transition duration-700"/></div>
+      <div class="col-span-2 row-span-2 ring-bone overflow-hidden"><img src="assets/gallery-01__f2886747-0e5f-4031-a53a-187b0877c4fa-1920w.jpg" alt="Interior" class="w-full h-full object-cover hover:scale-105 transition duration-700"/></div>
+      <div class="col-span-1 row-span-1 ring-bone overflow-hidden"><img src="assets/gallery-13__565fbdac-6177-4b95-9119-a061bdc61a29-1920w.jpg" alt="Detalle" class="w-full h-full object-cover hover:scale-105 transition duration-700"/></div>
+      <div class="col-span-3 row-span-1 ring-bone overflow-hidden"><img src="assets/gallery-07__dron03-1920w.jpeg" alt="Vista" class="w-full h-full object-cover hover:scale-105 transition duration-700"/></div>
+      <div class="col-span-3 row-span-1 ring-bone overflow-hidden"><img src="assets/gallery-14__e446a732-42d7-498b-ba6c-592467540806-9eb76618-1920w.jpg" alt="Estancia" class="w-full h-full object-cover hover:scale-105 transition duration-700"/></div>
+    </div>
+  </div>
+</section>
+
+<section class="py-16 md:py-28 bg-[var(--bone-soft)]">
+  <div class="container-x">
+    <div class="mono text-[11px] uppercase tracking-[0.3em] text-[var(--terra)] mb-3">04 · Lo que vais a usar</div>
+    <h2 class="serif text-4xl sm:text-5xl md:text-6xl max-w-4xl">No es una habitación con desayuno. Es <span class="italic">una casa con todo dentro</span>.</h2>
+
+    <div class="mt-10 md:mt-14 grid md:grid-cols-2 gap-x-10 md:gap-x-16 gap-y-2">
+      <div class="space-y-1">
+        <h3 class="serif text-2xl text-[var(--terra)] pb-4 border-b border-[var(--ink)]/10 mb-3">Dentro</h3>
+        <ul class="divide-y divide-[var(--ink)]/10">
+          <li class="py-4 flex justify-between"><span>Salón comedor con chimenea francesa</span><span class="mono text-xs uppercase tracking-widest text-[var(--muted)]">95 m²</span></li>
+          <li class="py-4 flex justify-between"><span>Mesa de comedor para todos</span><span class="mono text-xs uppercase tracking-widest text-[var(--muted)]">5 m de mesa</span></li>
+          <li class="py-4 flex justify-between"><span>Cocina abierta totalmente equipada</span><span class="mono text-xs uppercase tracking-widest text-[var(--muted)]">2 neveras</span></li>
+          <li class="py-4 flex justify-between"><span>Sala de fiesta insonorizada</span><span class="mono text-xs uppercase tracking-widest text-[var(--muted)]">Años 80</span></li>
+          <li class="py-4 flex justify-between"><span>Dardos, futbolín, equipo de música</span><span class="mono text-xs uppercase tracking-widest text-[var(--muted)]">Bar incluido</span></li>
+          <li class="py-4 flex justify-between"><span>Tele 65" con fútbol y plataformas</span><span class="mono text-xs uppercase tracking-widest text-[var(--muted)]">4K</span></li>
+          <li class="py-4 flex justify-between"><span>WiFi por fibra en toda la casa</span><span class="mono text-xs uppercase tracking-widest text-[var(--muted)]">Verdadero</span></li>
+        </ul>
+      </div>
+      <div class="space-y-1">
+        <h3 class="serif text-2xl text-[var(--terra)] pb-4 border-b border-[var(--ink)]/10 mb-3 mt-10 md:mt-0">Fuera</h3>
+        <ul class="divide-y divide-[var(--ink)]/10">
+          <li class="py-4 flex justify-between"><span>Porche con barbacoa de obra</span><span class="mono text-xs uppercase tracking-widest text-[var(--muted)]">Cubierto</span></li>
+          <li class="py-4 flex justify-between"><span>Paellero de gas</span><span class="mono text-xs uppercase tracking-widest text-[var(--muted)]">Para 25</span></li>
+          <li class="py-4 flex justify-between"><span>Piscina privada con solárium</span><span class="mono text-xs uppercase tracking-widest text-[var(--muted)]">15/06 – 15/09</span></li>
+          <li class="py-4 flex justify-between"><span>Jacuzzi integrado</span><span class="mono text-xs uppercase tracking-widest text-[var(--muted)]">Verano</span></li>
+          <li class="py-4 flex justify-between"><span>Vistas espectaculares a la sierra</span><span class="mono text-xs uppercase tracking-widest text-[var(--muted)]">Todo el año</span></li>
+          <li class="py-4 flex justify-between"><span>Pantano navegable con playa</span><span class="mono text-xs uppercase tracking-widest text-[var(--muted)]">Cerca</span></li>
+          <li class="py-4 flex justify-between"><span>Parking privado</span><span class="mono text-xs uppercase tracking-widest text-[var(--muted)]">Sin límite</span></li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="precios" class="py-16 md:py-28">
+  <div class="container-x">
+    <div class="mono text-[11px] uppercase tracking-[0.3em] text-[var(--terra)] mb-3">05 · Reservas</div>
+    <h2 class="serif text-4xl sm:text-5xl md:text-6xl max-w-3xl">Precio por la <span class="italic">casa entera</span>, no por cabeza.</h2>
+
+    <div class="mt-10 md:mt-14 grid sm:grid-cols-2 lg:grid-cols-3 gap-3 md:gap-5">
+      <article class="lift bg-white ring-bone rounded-sm p-8">
+        <div class="mono text-xs uppercase tracking-[0.25em] text-[var(--muted)]">Mínimo 2 noches</div>
+        <h3 class="serif text-3xl mt-4">Entre semana</h3>
+        <p class="text-sm text-[var(--muted)] mt-2">Lunes a jueves, todo el año.</p>
+        <div class="mt-6 num text-5xl">desde 850 €<span class="text-base font-normal text-[var(--muted)]">/noche</span></div>
+        <a href="https://wa.me/34638457769" target="_blank" rel="noopener" class="mt-6 inline-block text-sm font-semibold text-[var(--terra)]">Consultar →</a>
+      </article>
+      <article class="lift bg-[var(--ink)] text-[var(--bone)] rounded-sm p-8">
+        <div class="mono text-xs uppercase tracking-[0.25em] text-[var(--honey)]">El favorito</div>
+        <h3 class="serif text-3xl mt-4">Fin de semana</h3>
+        <p class="text-sm opacity-70 mt-2">Viernes + sábado · entrada V tarde.</p>
+        <div class="mt-6 num text-5xl text-[var(--honey)]">desde 1.150 €<span class="text-base font-normal opacity-70">/noche</span></div>
+        <a href="https://wa.me/34638457769" target="_blank" rel="noopener" class="mt-6 inline-block text-sm font-semibold underline">Consultar fechas →</a>
+      </article>
+      <article class="lift bg-white ring-bone rounded-sm p-8">
+        <div class="mono text-xs uppercase tracking-[0.25em] text-[var(--muted)]">Mínimo 3 noches</div>
+        <h3 class="serif text-3xl mt-4">Puentes y fiestas</h3>
+        <p class="text-sm text-[var(--muted)] mt-2">Semana Santa, Navidad, agosto.</p>
+        <div class="mt-6 num text-5xl">consúltanos</div>
+        <a href="https://wa.me/34638457769" target="_blank" rel="noopener" class="mt-6 inline-block text-sm font-semibold text-[var(--terra)]">Pedir precio →</a>
+      </article>
+    </div>
+
+    <p class="mono text-xs uppercase tracking-[0.3em] text-[var(--muted)] mt-8">* Precios orientativos sujetos a fecha y disponibilidad. Reserva con 30 % de señal.</p>
+  </div>
+</section>
+
+<section class="py-16 md:py-32 bg-[var(--terra)] text-white">
+  <div class="container-x grid md:grid-cols-12 gap-8 md:gap-10 items-center">
+    <div class="md:col-span-7">
+      <h2 class="serif text-4xl sm:text-5xl md:text-7xl">¿Vienes con los tuyos?</h2>
+      <p class="mt-5 md:mt-6 text-base md:text-lg opacity-90 max-w-xl">Mándanos un WhatsApp con la fecha y cuántos sois. Te contestamos hoy.</p>
+    </div>
+    <div class="md:col-span-5 space-y-3 md:space-y-4">
+      <a href="https://wa.me/34638457769?text=Hola%2C%20quer%C3%ADa%20reservar%20Miel%20Amarga" target="_blank" rel="noopener" class="block bg-white text-[var(--terra)] rounded-sm px-5 md:px-6 py-4 md:py-5 hover:bg-[var(--bone)]">
+        <div class="mono text-xs uppercase tracking-[0.3em] opacity-70">WhatsApp</div>
+        <div class="serif text-2xl md:text-3xl mt-1">638 45 77 69</div>
+      </a>
+      <a href="https://www.google.com/maps/place/Casa+Rural+Miel+Amarga" target="_blank" rel="noopener" class="block bg-[var(--terra-dark)] rounded-sm px-5 md:px-6 py-4 md:py-5 hover:bg-black/40">
+        <div class="mono text-xs uppercase tracking-[0.3em] opacity-70">Dirección</div>
+        <div class="serif text-xl md:text-2xl mt-1">C. Nueva Sierra Hl, 14<br/>19119 Albalate de Zorita</div>
+      </a>
+    </div>
+  </div>
+</section>
+
+<footer class="bg-[var(--ink)] text-[var(--bone)]/70 py-10">
+  <div class="container-x flex flex-col md:flex-row items-center justify-between gap-4">
+    <div class="serif italic text-xl text-[var(--bone)]">Miel Amarga</div>
+    <div class="mono text-[11px] uppercase tracking-[0.3em]">© 2026 · La Alcarria · Hecho con cariño</div>
+  </div>
+</footer>
+
+<a class="wa-fab" href="https://wa.me/34638457769?text=Hola%2C%20quer%C3%ADa%20reservar%20Miel%20Amarga" target="_blank" rel="noopener">
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="20" height="20" fill="currentColor"><path d="M.057 24l1.687-6.163a11.867 11.867 0 01-1.589-5.946C.16 5.335 5.495 0 12.05 0c3.181.001 6.167 1.24 8.413 3.488a11.82 11.82 0 013.48 8.414c-.003 6.557-5.34 11.892-11.893 11.892a11.9 11.9 0 01-5.688-1.448L.057 24zm6.597-3.807c1.676.995 3.276 1.591 5.392 1.592 5.448 0 9.886-4.434 9.889-9.885.002-5.462-4.415-9.89-9.881-9.892-5.452 0-9.887 4.434-9.889 9.884-.001 2.225.651 3.891 1.746 5.634l-.999 3.648 3.742-.981zm11.387-5.464c-.074-.124-.272-.198-.57-.347-.297-.149-1.758-.868-2.031-.967-.272-.099-.47-.149-.669.149-.198.297-.768.967-.941 1.165-.173.198-.347.223-.644.074-.297-.149-1.255-.462-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.297-.347.446-.521.151-.172.2-.296.3-.495.099-.198.05-.372-.025-.521-.075-.148-.669-1.611-.916-2.206-.242-.579-.487-.501-.669-.51l-.57-.01c-.198 0-.52.074-.792.372s-1.04 1.016-1.04 2.479 1.065 2.876 1.213 3.074c.149.198 2.095 3.2 5.076 4.487.71.306 1.263.489 1.694.626.712.226 1.36.194 1.872.118.571-.085 1.758-.719 2.006-1.413.248-.695.248-1.29.173-1.414z"/></svg>
+  638 45 77 69
+</a>
+
+</body>
+</html>
